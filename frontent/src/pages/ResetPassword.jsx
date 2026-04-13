@@ -44,7 +44,7 @@ function ResetPassword() {
                 <div>
                     <label htmlFor="newPassword">New Password:</label>
                     <input
-                        type='text'
+                        type='password'
                         placeholder='Enter new password'
                         name='newPassword'
                         id='newPassword'
@@ -55,7 +55,7 @@ function ResetPassword() {
                 <div>
                     <label htmlFor="confirmPassword">confirem Password:</label>
                     <input
-                        type='text'
+                        type='password'
                         placeholder='Enter confirm Password'
                         name='confirmPassword'
                         id='confirmPassword'

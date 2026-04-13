@@ -17,15 +17,6 @@ app.use(cors());
 app.use("/auth",authRouter);
 app.use('/products',productsRouter);
 
-app.get("/home", (req, res) => {
-  res.status(200).json({
-    message: "this is home page",
-  });
-});
-
-
-
-
 const startServer = async () => {
   try {
     await connectDB(); 
