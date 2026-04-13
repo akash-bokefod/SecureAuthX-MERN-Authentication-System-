@@ -1,0 +1,38 @@
+.container{
+    background-color: #fff;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 8px 8px 24px black;
+    padding: 14px 24px;
+}
+label{
+    font-size: 20px;
+}
+.container > form{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.container div{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input{
+    border: none;
+    outline: none;
+    border-bottom: 2px solid black;
+}
+
+.signup-btn{
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    background-color: purple;
+    color: #fff;
+    font-size: 1rem;
+}
+
