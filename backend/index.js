@@ -13,20 +13,24 @@ app.use(express.json({ limit: "16kb" }));
 app.use(express.urlencoded({ extended: true, limit: "16kb" }));
 app.use(cors());
 
+app.get("/", (req, res) => {
+  res.send("API WORKING");
+});
 
 app.use("/auth",authRouter);
 app.use('/products',productsRouter);
 
-const startServer = async () => {
-  try {
-    await connectDB(); 
-    app.listen(8080, () => {
-      console.log(`Server running on port ${port}`);
-    });
-  } catch (error) {
-    console.error("DB connection failed", error);
-    process.exit(1);
-  }
-};
+// const startServer = async () => {
+//   try {
+//     await connectDB(); 
+//     app.listen(8080, () => {
+//       console.log(`Server running on port ${port}`);
+//     });
+//   } catch (error) {
+//     console.error("DB connection failed", error);
+//     process.exit(1);
+//   }
+// };
 
-startServer();
+// startServer();
+export default app;
